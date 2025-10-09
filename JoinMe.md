@@ -7,7 +7,9 @@
 4. [Meetings and Organization](#meetings-and-organization)
 5. [Risk Planning](#risk-planning)
 6. [Planned Features](#planned-features)
-7. [Individual Retrospectives](#individual-retrospectives)
+7. [Architecture](#architecture)
+8. [Stand up meeting Retrospectives](#stand-up-meeting-retrospectives)
+8. [Individual Retrospectives](#individual-retrospectives)
 
 ---
 
@@ -170,6 +172,10 @@ Each PR must include:
 - Photo album in the group  
 - Event heatmap  
 - Calendar synchronization 
+
+---
+## Architecture
+<img width="900" height="600" alt="archi" src="https://github.com/user-attachments/assets/fd184ea4-42d7-45ac-ad4c-1f59aa47ab6d" />
 
 ---
 ## Stand up meeting Retrospectives
