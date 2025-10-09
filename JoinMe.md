@@ -7,6 +7,7 @@
 4. [Meetings and Organization](#meetings-and-organization)
 5. [Risk Planning](#risk-planning)
 6. [Planned Features](#planned-features)
+7. [Individual Retrospectives](#individual-retrospectives)
 
 ---
 
@@ -169,3 +170,9 @@ Each PR must include:
 - Photo album in the group  
 - Event heatmap  
 - Calendar synchronization 
+
+---
+
+## Individual Retrospectives
+
+Mohammed Saifur Rahman :
