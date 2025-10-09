@@ -176,4 +176,5 @@ Each PR must include:
 ## Individual Retrospectives
 
 Mohammed Saifur Rahman: https://docs.google.com/spreadsheets/d/1k04fhzDQo1mQE-oHPIYN_0peLxqp9zTTnMTnieNS174/edit?usp=sharing
+
 Bryan De Matos: https://docs.google.com/spreadsheets/d/10uMKioExqdGLLXqAX2-1xnZwC7TXgH_ZkeewVFqf9Iw/edit?gid=0#gid=0
