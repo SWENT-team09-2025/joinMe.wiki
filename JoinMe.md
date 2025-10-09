@@ -1,98 +1,98 @@
 # JoinMe
 
-## Table des matières
+## Table of Contents
 1. [Pull Requests (PR)](#pull-requests-pr)
-2. [Communication et résolution de conflits](#communication-et-résolution-de-conflits)
-3. [Convention de nommage des branches](#convention-de-nommage-des-branches)
-4. [Réunions et organisation](#réunions-et-organisation)
-5. [Planification des risques](#planification-des-risques)
-6. [Fonctionnalités prévues](#fonctionnalités-prévues)
+2. [Communication and Conflict Resolution](#communication-and-conflict-resolution)
+3. [Branch Naming Convention](#branch-naming-convention)
+4. [Meetings and Organization](#meetings-and-organization)
+5. [Risk Planning](#risk-planning)
+6. [Planned Features](#planned-features)
 
 ---
 
 ## Pull Requests (PR)
 
-### Contenu obligatoire d’une PR
-Chaque PR doit inclure :
-- **Titre clair et concis** (exemple : `feature/login-authentication`)  
-- **Description complète** : problème résolu, solution proposée, référence à l’issue associée  
-- **Checklist** :
-  - [ ] Tests unitaires/intégration passés  
-  - [ ] Respect des conventions de code  
-  - [ ] Documentation mise à jour si nécessaire  
+### Required PR Content
+Each PR must include:
+- **Clear and concise title** (example: `feature/login-authentication`)  
+- **Complete description**: problem solved, proposed solution, reference to associated issue  
+- **Checklist**:
+  - [ ] Unit/integration tests passed  
+  - [ ] Code conventions respected  
+  - [ ] Documentation updated if necessary  
 
-### Processus de revue
-- Chaque PR doit être revue par **au moins un coéquipier** avant fusion.  
-- La revue doit se concentrer sur :
-  - **Design** : architecture, patterns, intégration future  
-  - **Implémentation** : logique, qualité du code, lisibilité, sécurité  
-- **Préfixes pour commentaires** :
-  - `important` → problème majeur  
-  - `question` → clarification demandée  
-  - `nitpick` → détail mineur  
+### Review Process
+- Each PR must be reviewed by **at least one teammate** before merging.  
+- The review should focus on:
+  - **Design**: architecture, patterns, future integration  
+  - **Implementation**: logic, code quality, readability, security  
+- **Comment prefixes**:
+  - `important` → major issue  
+  - `question` → clarification needed  
+  - `nitpick` → minor detail  
 
-### Règles de fusion
-- Fusionner uniquement après :
-  - Approbation d’au moins un reviewer  
-  - CI/CD verte  
-- Pour les PR très petites et triviales, un simple **LGTM** (“Looks Good To Me”) est acceptable.  
-
----
-
-## Communication et résolution de conflits
-
-### Principes généraux
-- **Transparence** : communiquer immédiatement tout conflit ou fusion complexe  
-- **Collaboration** : discuter toutes les décisions importantes avant de fusionner  
-- **Documentation** : expliquer toute résolution de conflit dans la PR ou le message de commit  
-
-### Canaux de communication
-- Canal principal : Telegram / Discord  
-- Pour les problèmes urgents ou complexes : réunion rapide vidéo ou physique  
-- Documentation : PR GitHub, messages de commit, documentation du code  
-
-### Processus de résolution de conflits
-1. Notifier l’équipe dès qu’un conflit est identifié  
-2. Analyser ensemble pour déterminer si le conflit est simple ou complexe  
-3. Organiser un appel ou mini-réunion pour les conflits complexes  
-4. Assigner une personne pour résoudre le conflit et documenter la solution  
-5. Fusionner uniquement après validation par tous les membres concernés  
-
-**Bonnes pratiques** :  
-- Ne jamais résoudre seul un conflit complexe  
-- Garder la discussion centrée sur le code, pas sur l’auteur  
+### Merge Rules
+- Merge only after:
+  - Approval from at least one reviewer  
+  - Green CI/CD  
+- For very small and trivial PRs, a simple **LGTM** ("Looks Good To Me") is acceptable.  
 
 ---
 
-## Convention de nommage des branches
+## Communication and Conflict Resolution
 
-### Structure générale
-- `type` : type de travail  
-- `description` : brève description de la fonctionnalité ou du bug  
+### General Principles
+- **Transparency**: immediately communicate any conflict or complex merge  
+- **Collaboration**: discuss all important decisions before merging  
+- **Documentation**: explain any conflict resolution in the PR or commit message  
 
-### Types de branches
-- `feature/` → nouvelle fonctionnalité (ex: `feature/login-authentication`)  
-- `bugfix/` → correction de bug (ex: `bugfix/issue-42-navbar`)  
-- `hotfix/` → correction urgente en production (ex: `hotfix/payment-error`)  
-- `chore/` → tâches techniques (ex: `chore/update-eslint`)  
-- `experiment/` → travail exploratoire ou prototype (ex: `experiment/new-dashboard-ui`)  
+### Communication Channels
+- Main channel: Telegram / Discord  
+- For urgent or complex issues: quick video or in-person meeting  
+- Documentation: GitHub PR, commit messages, code documentation  
 
-### Bonnes pratiques
-- Utiliser des mots courts et explicites séparés par des `-`  
-- Ne jamais créer de branche directement sur `main` ou `master`  
-- Chaque branche doit correspondre à une issue ou story du backlog  
-- Supprimer les branches locales et distantes après fusion  
+### Conflict Resolution Process
+1. Notify the team as soon as a conflict is identified  
+2. Analyze together to determine if the conflict is simple or complex  
+3. Organize a call or mini-meeting for complex conflicts  
+4. Assign someone to resolve the conflict and document the solution  
+5. Merge only after validation by all concerned members  
+
+**Best Practices**:  
+- Never resolve a complex conflict alone  
+- Keep the discussion focused on the code, not the author  
 
 ---
 
-## Réunions et organisation
+## Branch Naming Convention
 
-### Stand-up régulier
-- **Lundi** : 10h00  
-- **Jeudi** : 13h00 (lieu défini avant la réunion)  
-- **Budget temps** : vérifier les tableaux M1 et M2  
+### General Structure
+- `type`: type of work  
+- `description`: brief description of the feature or bug  
 
-### Organisation SM et PO
+### Branch Types
+- `feature/` → new feature (ex: `feature/login-authentication`)  
+- `bugfix/` → bug fix (ex: `bugfix/issue-42-navbar`)  
+- `hotfix/` → urgent production fix (ex: `hotfix/payment-error`)  
+- `chore/` → technical tasks (ex: `chore/update-eslint`)  
+- `experiment/` → exploratory work or prototype (ex: `experiment/new-dashboard-ui`)  
+
+### Best Practices
+- Use short and explicit words separated by `-`  
+- Never create a branch directly on `main` or `master`  
+- Each branch should correspond to an issue or story from the backlog  
+- Delete local and remote branches after merging  
+
+---
+
+## Meetings and Organization
+
+### Regular Stand-up
+- **Monday**: 10:00 AM  
+- **Thursday**: 1:00 PM (location defined before the meeting)  
+- **Time budget**: check M1 and M2 tables  
+
+### SM and PO Organization
 | Sprint | Scrum Master | Product Owner |
 |--------|--------------|---------------|
 | S1     | Vincent      | Saifur        |
@@ -109,63 +109,63 @@ Chaque PR doit inclure :
 
 ---
 
-## Planification des risques
+## Risk Planning
 
 ### 1. Firebase Integration
-- **Risque** : NoSQL, Auth OAuth, règles de sécurité Firestore  
-- **Mitigation** : 1-2 membres réalisent tutos Firebase en S1, PoC avant Sprint 1  
+- **Risk**: NoSQL, OAuth Auth, Firestore security rules  
+- **Mitigation**: 1-2 members complete Firebase tutorials in S1, PoC before Sprint 1  
 
-### 2. Localisation GPS
-- **Risque** : précision GPS, permissions, batterie  
-- **Mitigation** : commencer avec localisation basique, optimisations batterie plus tard  
+### 2. GPS Localization
+- **Risk**: GPS accuracy, permissions, battery drain  
+- **Mitigation**: start with basic location, battery optimizations later  
 
-### 3. Notifications push
-- **Risque** : policies constructeur Android qui tuent les apps  
-- **Mitigation** : centre de notification dans l’app, fonctionnalités avancées en S2+  
+### 3. Push Notifications
+- **Risk**: Android manufacturer policies that kill apps  
+- **Mitigation**: in-app notification center, advanced features in S2+  
 
-### 4. Mode hors-ligne & synchronisation
-- **Risque** : conflits d’écriture, résolutions Firestore non adaptées  
-- **Mitigation** : mode lecture seule en S1, écritures hors-ligne S2+  
+### 4. Offline Mode & Synchronization
+- **Risk**: write conflicts, Firestore resolutions not adapted  
+- **Mitigation**: read-only mode in S1, offline writes in S2+  
 
 ### 5. Google Sign-In OAuth
-- **Risque** : multi-étapes de configuration, erreurs cryptiques  
-- **Mitigation** : setup S0, documenter, fallback email/mot de passe  
+- **Risk**: multi-step configuration, cryptic errors  
+- **Mitigation**: setup in S0, document, email/password fallback  
 
 ### 6. Google Maps API
-- **Risque** : sécurité clé, limite gratuite  
-- **Mitigation** : config clé tôt, restrictions package, monitoring usage  
+- **Risk**: key security, free tier limits  
+- **Mitigation**: early key config, package restrictions, usage monitoring  
 
-### 7. Limites API & coûts
-- **Risque** : dépassement des quotas Firestore ou Maps  
-- **Mitigation** : alertes facturation, cache, pagination, limiter utilisateurs  
+### 7. API Limits & Costs
+- **Risk**: exceeding Firestore or Maps quotas  
+- **Mitigation**: billing alerts, caching, pagination, limit users  
 
 ---
 
-## Fonctionnalités prévues
+## Planned Features
 
-- Créer un événement  
-- Rejoindre un événement  
-- Voir événements à proximité  
-- Filtrer par catégorie / lieu / date  
-- Liste de tous les événements  
-- Authentification  
+- Create an event  
+- Join an event  
+- View nearby events  
+- Filter by category / location / date  
+- List of all events  
+- Authentication  
 - Chat  
-- Carte  
-- Profil  
-- Notifications pour événements à venir  
-- Notifications pour nouvelles catégories suivies  
-- Événements récurrents automatiques  
-- Événements privés/publics  
-- Noter les événements  
-- Partager un lien pour les événements  
-- Événements sauvegardés / favoris  
-- Alertes d’annulation d’événements  
-- Signaler un utilisateur  
-- Réputation / Note utilisateur  
-- Mode sombre / clair  
-- Définir le niveau de compétence  
-- Lien d’invitation  
-- Présence en direct (GPS → notification arrivée)  
-- Album photo dans le groupe  
-- Heatmap d’événements  
-- Synchronisation calendrier  
+- Map  
+- Profile  
+- Notifications for upcoming events  
+- Notifications for new followed categories  
+- Automatic recurring events  
+- Private/public events  
+- Rate events  
+- Share a link for events  
+- Saved / favorite events  
+- Event cancellation alerts  
+- Report a user  
+- Reputation / User rating  
+- Dark / light mode  
+- Set skill level  
+- Invitation link  
+- Live presence (GPS → arrival notification)  
+- Photo album in the group  
+- Event heatmap  
+- Calendar synchronization 
