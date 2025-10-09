@@ -172,6 +172,8 @@ Each PR must include:
 - Calendar synchronization 
 
 ---
+## Stand up meeting Retrospectives
+link: https://docs.google.com/spreadsheets/d/1JP2G-xgY9pmDgtnNZiFCyHwZ36dzhrEG2f1E0ikZXrQ/edit?usp=sharing
 
 ## Individual Retrospectives
 
