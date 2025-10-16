@@ -173,7 +173,7 @@ Each PR must include:
 - Calendar synchronization 
 
 ---
-## Architecture
+## Architecture diagram
 <img width="1001" height="661" alt="archi" src="https://github.com/user-attachments/assets/2973bb48-f006-43f2-8845-b6d91b2c0157" />
 
 ---
