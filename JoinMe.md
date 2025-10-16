@@ -182,7 +182,7 @@ link: https://docs.google.com/spreadsheets/d/1JP2G-xgY9pmDgtnNZiFCyHwZ36dzhrEG2f
 
 ---
 ## Team Retrospective
-link sprint 1: https://docs.google.com/spreadsheets/d/1WZ2dqpJOh4WYdSAmrvxXXe0rHtTcU2OUARKQbtBWlHY/edit?usp=sharing
+link: https://docs.google.com/spreadsheets/d/1WZ2dqpJOh4WYdSAmrvxXXe0rHtTcU2OUARKQbtBWlHY/edit?usp=sharing
 
 ---
 ## Individual Retrospectives
