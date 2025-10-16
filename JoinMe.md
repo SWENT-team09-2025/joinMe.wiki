@@ -171,7 +171,7 @@ Each PR must include:
 - Photo album in the group  
 - Event heatmap  
 - Calendar synchronization 
-<img width="900" height="600" alt="archi" src="https://github.com/user-attachments/assets/fd184ea4-42d7-45ac-ad4c-1f59aa47ab6d" />
+
 ---
 ## Architecture
 <img width="1001" height="661" alt="archi" src="https://github.com/user-attachments/assets/2973bb48-f006-43f2-8845-b6d91b2c0157" />
