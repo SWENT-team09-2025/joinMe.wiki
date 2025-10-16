@@ -11,7 +11,7 @@
 8. [Individual Retrospectives](#individual-retrospectives)
 
 ---
-##APK downloads
+## APK downloads
 link: https://github.com/SWENT-team09-2025/joinMe/actions/runs/18571156480
 
 ## Pull Requests (PR)
