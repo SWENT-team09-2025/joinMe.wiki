@@ -1,4 +1,3 @@
-# JoinMe
 
 ## Table of Contents
 1. [Pull Requests (PR)](#pull-requests-pr)
