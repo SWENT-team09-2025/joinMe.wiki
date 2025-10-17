@@ -198,3 +198,5 @@ Pfeffer Mathieu : https://docs.google.com/spreadsheets/d/1lwe0zltGj-_9dWV_mUgRwm
 Lonfat Vincent: https://docs.google.com/spreadsheets/d/16i1PSx13N67cyT-iLn0OZwKE1rh_BtuNVnxS84ga0Zc/edit?usp=sharing
 
 Alexis Romain Poudens: https://docs.google.com/spreadsheets/d/1llhirmakY07rtXxNtnxmk8YfAMhN3m6WN9gYDkEQZM8/edit?usp=sharing
+
+Jeremy Zumstein: https://docs.google.com/spreadsheets/d/1bW-qRwDrJUkCFbuC33VTZ9BmrHiM4UxhhqOwBuxIeSM/edit?gid=1953565863#gid=1953565863
