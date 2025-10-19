@@ -1,1 +1,0 @@
-Atilla Altug Ulkumen: https://docs.google.com/document/d/1Bz605gAyd1ckBzbj51oQz8yEHJacZ25OiPPof2VfR_A/edit?tab=t.0#heading=h.ujo53m45wpvm
