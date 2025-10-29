@@ -38,7 +38,8 @@ Each PR must include:
 ### Merge Rules
 - Merge only after:
   - Approval from at least one reviewer  
-  - Green CI/CD  
+  - Green CI/CD 
+  - SonarCloud line Coverage above or equal to 80%
 - For very small and trivial PRs, a simple **LGTM** ("Looks Good To Me") is acceptable.  
 
 ---
