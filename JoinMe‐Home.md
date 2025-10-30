@@ -107,10 +107,10 @@ Each PR must include:
 | S5     | Atilla       | Bryan         |
 | S6     | Alexis       | Saifur        |
 | S7     | Vincent      | Jeremy        |
-| S8     | Mathieu      | Bryan         |
+| S8     | Bryan        | Mathieu       |
 | S9     | Atilla       | Vincent       |
 | S10    | Alexis       | Jeremy        |
-| S11    | Jeremy       | Mathieu       |
+| S11    | Jeremy       | Bryan         |
 
 ---
 
