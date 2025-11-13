@@ -177,7 +177,11 @@ Each PR must include:
 
 ---
 ## Architecture diagram
+### M1
 <img width="1001" height="661" alt="archi" src="https://github.com/user-attachments/assets/2973bb48-f006-43f2-8845-b6d91b2c0157" />
+
+### M2
+<img width="1197" height="672" alt="Capture d’écran 2025-11-13 à 23 36 03" src="https://github.com/user-attachments/assets/1eda57f0-98d3-428b-b8ea-146c772e79ce" />
 
 ---
 ## Stand up meeting Retrospectives
