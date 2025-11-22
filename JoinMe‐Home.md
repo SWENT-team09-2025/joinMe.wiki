@@ -111,8 +111,7 @@ Each PR must include:
 | S7     | Vincent      | Jeremy        |
 | S8     | Bryan        | Mathieu       |
 | S9     | Atilla       | Vincent       |
-| S10    | Alexis       | Jeremy        |
-| S11    | Jeremy       | Bryan         |
+| S10    | Jeremy       | Bryan         |
 
 ---
 
