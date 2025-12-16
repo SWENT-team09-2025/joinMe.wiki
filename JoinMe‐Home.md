@@ -184,6 +184,9 @@ Each PR must include:
 ### M2
 <img width="1197" height="672" alt="Capture d’écran 2025-11-13 à 23 36 03" src="https://github.com/user-attachments/assets/1eda57f0-98d3-428b-b8ea-146c772e79ce" />
 
+### M3
+<img width="1230" height="722" alt="Capture d’écran 2025-12-16 à 18 39 24" src="https://github.com/user-attachments/assets/fe22e7a1-07fd-4e3d-91c3-8af84c141abb" />
+
 ---
 ## Stand up meeting Retrospectives
 link: https://docs.google.com/spreadsheets/d/1JP2G-xgY9pmDgtnNZiFCyHwZ36dzhrEG2f1E0ikZXrQ/edit?usp=sharing
