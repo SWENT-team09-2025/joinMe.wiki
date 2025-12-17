@@ -14,7 +14,9 @@
 ## APK downloads
 link for M1 APK: https://github.com/SWENT-team09-2025/joinMe/actions/runs/18571156480/artifacts/4292101187
 
-linkfor M2 APK: https://github.com/SWENT-team09-2025/joinMe/actions/runs/19349836748/artifacts/4563053806
+link for M2 APK: https://github.com/SWENT-team09-2025/joinMe/actions/runs/19349836748/artifacts/4563053806
+
+link for M3 APK: https://github.com/SWENT-team09-2025/joinMe/actions/runs/20314040644
 
 ## Pull Requests (PR)
 
